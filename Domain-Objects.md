@@ -14,7 +14,7 @@
   * team: String - the name of the team which the match belongs to
   * date: Date - the date the match was played on
   * win: boolean - whether the team won or lost the match 'true' for a win, 'false' for a loss
-  * type: oneOf("casual", "scrim", "tournament") - the nature of the match played.
+  * type: oneOf["casual", "scrim", "tournament"] - the nature of the match played.
 
 
 Relationships
